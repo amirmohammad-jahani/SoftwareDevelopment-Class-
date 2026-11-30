@@ -1,18 +1,2 @@
-﻿def apply_discount(price, percent):
-    return price * (100 - percent) / 100
-
-def add_tax(price, rate=0.2):
-    return price * (1 + rate)
-
-def apply_coupon(price):
-    return price -5 
-Product
-
-def search_by_name(products, text):
-    return [p for p in products if text.lower() in p.name.lower()]
-
-def low_stock(stock, limit=5):
-    return "Hello"
-
 def out_of_stock(stock):
     return [sku for sku , qty in stock.items() if qty == 0]
